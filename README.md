@@ -62,7 +62,7 @@ Both methods ensure that the hidden information is visually undetectable.
 * FFmpeg (via fluent-ffmpeg)
 * Jimp
 
-### Storage / Authentication (Prototype)
+### Storage / Authentication 
 
 * JSON-based local storage
 
